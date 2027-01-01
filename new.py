@@ -9,6 +9,7 @@ if day:
     periodattend= int(input('classs attended'))
     if periodattend:
         attendperoid +=periodattend
+        totalperoid+=day
     else:
         totalperoid+=day
 
